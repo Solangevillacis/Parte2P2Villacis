@@ -1,4 +1,4 @@
-package interfaces;
+package progreso3.interfaces;
 
 public abstract class Animal implements IAnimal{
     private String nombre;

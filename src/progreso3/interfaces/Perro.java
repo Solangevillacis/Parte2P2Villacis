@@ -1,4 +1,4 @@
-package interfaces;
+package progreso3.interfaces;
 
 public class Perro extends Animal{
 
